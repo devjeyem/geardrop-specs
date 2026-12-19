@@ -6,7 +6,7 @@
 
 ## Update a requirement
 
-1. Edit `business-logic-v1.0.md`; replace placeholders with approved facts, not assumptions.
+1. Edit `analysis/business-logic-v1.0.md`; replace placeholders with approved facts, not assumptions.
 2. Reconcile the user-level and feature-access tables (see 04 #1).
 3. Record the reason and evidence in the relevant skills document or `INBOX.md`.
 4. Use the commit format in 03 once a Git commit is made.

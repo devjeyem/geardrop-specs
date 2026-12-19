@@ -301,7 +301,7 @@ New migrations reach the server before every client has upgraded, so all changes
 
 ### Versioned schema artifacts
 
-`db-schema/` holds versioned PostgreSQL artifacts. Version numbers communicate what a file is,
+`design/db-schema/` holds versioned PostgreSQL artifacts. Version numbers communicate what a file is,
 not merely when it was written:
 
 | Artifact | Version rule | Example |

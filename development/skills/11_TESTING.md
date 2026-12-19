@@ -6,4 +6,4 @@
 
 No tests, coverage, fixtures, or test commands are present. Do not report coverage or test success.
 
-The release policy assigns unit testing to developers on `main`, system testing to QA on `beta`, and independent integration testing to published bundles on `release`. **Why:** `git-guidelines.md` separates these gates. **Miss →** unreviewed development code may be represented as independently tested.
+The release policy assigns unit testing to developers on `main`, system testing to QA on `beta`, and independent integration testing to published bundles on `release`. **Why:** `development/git-guidelines.md` separates these gates. **Miss →** unreviewed development code may be represented as independently tested.
